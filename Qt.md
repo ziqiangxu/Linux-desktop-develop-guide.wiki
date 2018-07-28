@@ -1,0 +1,23 @@
+## Qt的一个简短的介绍
+Qt是一个跨平台的C++/C图形库，被广泛用于桌面程序和嵌入式程序开发。鉴于它的强大，它和许多编程语言进行了绑定，如Python、Java、Go、Ruby、C#、Ada、Pascal、PHP、Haskell、Lua，可以使用这些语言来进行开发。据我所知，除了用C++/Qt，就PyQt用得比较多，网络上的资料也比较多。在Qt官方文档可以找到jambi（Qt的Java绑定）的example，不知道是不是官方做的绑定，本人不了解Java，不做深究。
+
+## 进入正题
+本人对PyQt熟悉一点，并且Qt官方在2019年将对Python进行支持，所以大家学习PyQt和Qt/C++比较好，会少踩一些坑。基于多方面的考虑，deepin官方开发的桌面GUI程序基本都是使用Qt/C++技术，我们作为社区开发者，并不一定要和官方选用相同的技术，用自己喜欢或者擅长的技术就可以啦。大家多多学习吧，多学一些东西可能会给你带来一些意想不到的收获。比如说我，现在就靠着PyQt这个技术混饭吃。下面是我搜集的一些资料
+
+### Qt/C++
+Qt官网 [https://www.qt.io/](https://www.qt.io/) 主要用于下载Qt的安装包    
+Qt的中文社区 [http://www.qter.org/](http://www.qter.org/) 我的第一个Qt程序是在这个网站的指导下写出来的    
+> 我的学习心得：
+> 1. 学好C++；
+> 2. 利用好QtCreator的帮助文档；
+> 3. 可以了解一下QML，我觉得这是一种更加先进的GUI开发方式
+
+### PyQt
+PyQt官网 [http://pyqt.sourceforge.net/Docs/PyQt5/](http://pyqt.sourceforge.net/Docs/PyQt5/) PyQt官方的参考手册    
+PyQt中文教程　[http://code.py40.com/pyqt5/](http://code.py40.com/pyqt5/)    
+PyQt tutorial [下载PDF](https://github.com/ziqiangxu/sources1/blob/master/deepin/pyqt_tutorial.pdf) 这个是一个前辈发给我的，用着不错    
+PyQt5 tutorial [http://zetcode.com/gui/pyqt5/](http://zetcode.com/gui/pyqt5/) 这个是老王推荐的，我感觉挺不错的    
+> 我的学习心得：
+> 1. 用PyCharm这个IDE，按【CTR + B】可以快速跳转函数的定义和使用处，以便你查看更多细节；
+> 2. 如果你对Qt/C++比较了解的话，你会发现某些Qt/C++的类函数不被PyQt所支持；
+> 3. 了解一下SIP，可能在你想要回收Qt控件的时候有大用处。
